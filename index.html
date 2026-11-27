@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Iceman's developer portfolio. Explore my projects, skills, and journey into web development.">
+  <title>Iceman | Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="header">
+    <nav class="navbar container">
+      <a href="#home" class="logo">ICEMAN<span>.</span></a>
+
+      <button class="menu-toggle" aria-label="Toggle navigation"
+              aria-expanded="false">
+        ☰
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero container">
+      <div class="hero-content">
+        <p class="eyebrow">ASPIRING FRONT-END DEVELOPER</p>
+
+        <h1>
+          Turning ideas into
+          <span>digital experiences.</span>
+        </h1>
+
+        <p class="hero-description">
+          I'm a developer passionate about building things,
+          learning new technologies, and solving problems
+          through code.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn primary">Explore My Work</a>
+          <a href="#contact" class="btn secondary">Contact Me</a>
+        </div>
+
+        <div class="social-links">
+          <a href="https://github.com/Iceman262"
+             target="_blank" rel="noopener noreferrer">
+            GitHub ↗
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="code-card">
+          <div class="code-header">
+            <span></span><span></span><span></span>
+            <p>developer.js</p>
+          </div>
+          <pre><code><span class="purple">const</span> developer = {
+  name: <span class="green">"Iceman"</span>,
+  focus: <span class="green">"Web Development"</span>,
+  skills: [
+    <span class="green">"HTML"</span>,
+    <span class="green">"CSS"</span>,
+    <span class="green">"JavaScript"</span>,
+    <span class="green">"SQL"</span>
+  ],
+  learning: <span class="green">"Every day"</span>
+};</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section container">
+      <p class="eyebrow">GET TO KNOW ME</p>
+      <h2>About <span>Me</span></h2>
+
+      <p class="section-description">
+        I'm an aspiring developer building my skills in
+        front-end web development. I enjoy learning how
+        technology works and putting that knowledge into
+        practice through personal projects.
+      </p>
+
+      <p class="section-description">
+        My experience with SQL, Bash, and programming
+        fundamentals has helped me develop a foundation
+        in problem-solving. I'm currently expanding my
+        knowledge of CSS and JavaScript.
+      </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section container">
+      <p class="eyebrow">WHAT I WORK WITH</p>
+      <h2>My <span>Skills</span></h2>
+
+      <div class="skills-grid">
+        <article class="skill-card">
+          <h3>HTML</h3>
+          <p>Structuring web pages and content.</p>
+        </article>
+
+        <article class="skill-card">
+          <h3>CSS</h3>
+          <p>Learning layouts, styling, and responsive design.</p>
+        </article>
+
+        <article class="skill-card">
+          <h3>JavaScript</h3>
+          <p>Learning interactive web development.</p>
+        </article>
+
+        <article class="skill-card">
+          <h3>SQL</h3>
+          <p>Working with relational databases.</p>
+        </article>
+
+        <article class="skill-card">
+          <h3>Bash</h3>
+          <p>Writing scripts and command-line applications.</p>
+        </article>
+
+        <article class="skill-card">
+          <h3>Git & GitHub</h3>
+          <p>Managing and showcasing development projects.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section container">
+      <p class="eyebrow">MY WORK</p>
+      <h2>Featured <span>Projects</span></h2>
+
+      <p class="section-description">
+        Here are three projects I've worked on while
+        developing my programming skills.
+      </p>
+
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <div class="project-icon">⚽</div>
+          <p class="project-number">PROJECT 01</p>
+          <h3>World Cup Database</h3>
+          <p>
+            A SQL database project focused on storing
+            and working with FIFA World Cup information.
+          </p>
+          <div class="tags">
+            <span>PostgreSQL</span>
+            <span>SQL</span>
+          </div>
+          <a href="https://github.com/Iceman262/FCC-Worldcup-database"
+             target="_blank" rel="noopener noreferrer"
+             class="project-link">
+            View on GitHub ↗
+          </a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-icon">⚗️</div>
+          <p class="project-number">PROJECT 02</p>
+          <h3>Periodic Table</h3>
+          <p>
+            A command-line project for retrieving
+            chemical element information.
+          </p>
+          <div class="tags">
+            <span>Bash</span>
+            <span>PostgreSQL</span>
+          </div>
+          <a href="https://github.com/Iceman262/FCC-Periodic-table"
+             target="_blank" rel="noopener noreferrer"
+             class="project-link">
+            View on GitHub ↗
+          </a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-icon">🎮</div>
+          <p class="project-number">PROJECT 03</p>
+          <h3>Number Guessing Game</h3>
+          <p>
+            A terminal-based number guessing game
+            built with shell scripting.
+          </p>
+          <div class="tags">
+            <span>Bash</span>
+            <span>Linux</span>
+          </div>
+          <a href="https://github.com/Iceman262/FCC-number_guess-game"
+             target="_blank" rel="noopener noreferrer"
+             class="project-link">
+            View on GitHub ↗
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact container">
+      <p class="eyebrow">LET'S CONNECT</p>
+      <h2>Have an opportunity? <span>Let's talk.</span></h2>
+
+      <p>
+        I'm open to opportunities where I can learn,
+        contribute, and grow as a developer.
+      </p>
+
+      <a href="https://github.com/Iceman262"
+         target="_blank" rel="noopener noreferrer"
+         class="btn primary">
+        Find Me on GitHub ↗
+      </a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Iceman. Built with HTML, CSS & JavaScript.</p>
+  </footer>
+
+</body>
+</html>
